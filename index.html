@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Главная — Бахытхан Тамерлан</title>
+  <meta name="description" content="Учебное портфолио: работы по информатике, принципы UX/UI, HTML, CSS и JavaScript">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="index.html" class="logo">Тамерлан<span class="logo-star">●</span></a>
+    <nav class="site-nav" id="siteNav" aria-label="Основное меню">
+      <a href="index.html" class="active" aria-current="page">Главная</a>
+      <a href="safety.html" title="Техника безопасности и охрана труда">Безопасность</a>
+      <a href="hardware.html" title="Компьютерное оборудование и периферия">Оборудование</a>
+      <a href="software.html" title="Операционные системы и программное обеспечение">ОС и ПО</a>
+      <a href="security.html" title="Информационная безопасность">Инфобезопасность</a>
+      <a href="ux-ui.html">UX/UI</a>
+      <a href="html-css.html" title="HTML, CSS и JavaScript">HTML · CSS · JS</a>
+      <a href="reviews.html">Отзывы</a>
+    </nav>
+    <div class="topbar-tools">
+      <button type="button" class="theme-toggle" id="themeToggle" aria-pressed="false">☾ Тёмная тема</button>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav">☰ Меню</button>
+    </div>
+  </div>
+</header>
+
+<main id="content">
+<section class="home-hero" aria-labelledby="hello">
+  <div class="home-hero-content">
+    <div class="hero-badge">Web Design · 2 курс · группа 2-135 W-D</div>
+    <h1 id="hello">Бахытхан<br><span>Тамерлан</span></h1>
+    <p class="hero-desc">Учусь делать понятные и аккуратные сайты. Здесь собраны мои работы по информатике и сам сайт, написанный с нуля.</p>
+    <div class="hero-actions">
+      <a href="#works" class="btn">Смотреть работы</a>
+      <a href="reviews.html" class="btn secondary">Оставить отзыв</a>
+    </div>
+    <pre class="hero-card" aria-label="Коротко обо мне"><b>const</b> student = {
+  name: "Тамерлан",
+  group: "2-135 W-D",
+  focus: "Web Design",
+  stack: ["HTML", "CSS", "JS"]
+};</pre>
+  </div>
+</section>
+
+<div class="about-strip">
+  <div class="about-strip-inner">
+    <div class="about-item"><span class="about-label">Специальность</span><span class="about-value">Web Design</span></div>
+    <div class="about-item"><span class="about-label">Курс</span><span class="about-value">2 курс</span></div>
+    <div class="about-item"><span class="about-label">Группа</span><span class="about-value">2-135 W-D</span></div>
+    <div class="about-item"><span class="about-label">Изучаю</span><span class="about-value">Веб-дизайн · HTML · CSS · JavaScript</span></div>
+  </div>
+</div>
+
+<div class="page-content">
+<h2 class="section-title" id="about">О себе</h2>
+<section class="about-me" aria-label="Обо мне">
+  <div class="about-text">
+    <h3>Привет! Я Тамерлан</h3>
+    <div class="badge-row"><span class="badge">Бахытхан Тамерлан</span><span class="badge">Web Design</span><span class="badge">2 курс</span><span class="badge">группа 2-135 W-D</span></div>
+    <!-- TODO: заменить текст ниже на свой рассказ о себе -->
+    <p>Я студент специальности Web Design. Учусь создавать сайты: продумываю, как всё должно выглядеть, и пишу страницы на HTML, CSS и JavaScript.</p>
+    <p>Мне нравится видеть готовый результат, поэтому я собрал здесь всё, чему научился за время учёбы.</p>
+    <p>Хочу и дальше развиваться в веб-дизайне и делать сайты, которыми удобно пользоваться.</p>
+  </div>
+</section>
+
+<h2 class="section-title">Для чего это портфолио</h2>
+<p class="intro">Это учебное портфолио собирает в одном месте мои результаты обучения: практические работы по информатике и сам сайт, написанный на HTML, CSS и JavaScript. Здесь можно быстро найти нужные материалы по теме. Через форму в разделе «Отзывы» можно оставить мнение о работе — оно сохранится в базе данных.</p>
+
+<h2 class="section-title" id="works">Разделы сайта</h2>
+<div class="card-grid">
+  <a class="topic-card" href="safety.html">
+    <h3>Техника безопасности и охрана труда</h3>
+    <p>Безопасная работа с компьютером и периферией.</p>
+  </a>
+  <a class="topic-card" href="hardware.html">
+    <h3>Компьютерное оборудование и периферия</h3>
+    <p>Устройства, диагностика, подбор комплектации.</p>
+  </a>
+  <a class="topic-card" href="software.html">
+    <h3>Операционные системы и программное обеспечение</h3>
+    <p>Установка систем, программы, лицензии.</p>
+  </a>
+  <a class="topic-card" href="security.html">
+    <h3>Информационная безопасность</h3>
+    <p>Антивирусы, резервные копии, восстановление.</p>
+  </a>
+  <a class="topic-card" href="ux-ui.html">
+    <h3>Принципы UX/UI</h3>
+    <p>Как принципы дизайна применены в этом сайте.</p>
+  </a>
+  <a class="topic-card" href="html-css.html">
+    <h3>HTML, CSS и JavaScript</h3>
+    <p>Какие технологии использованы на сайте.</p>
+  </a>
+  <a class="topic-card" href="reviews.html">
+    <h3>Отзывы</h3>
+    <p>Форма и список отзывов, данные хранятся в базе.</p>
+  </a>
+</div>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-logo">Тамерлан<span>●</span></div>
+  <p>Бахытхан Тамерлан · группа 2-135 W-D</p>
+  <p>© 2026 · Учебный проект: сайт создан в образовательных целях</p>
+  <p><a href="admin.html">Вход для владельца</a></p>
+</footer>
+<div class="toast-area" id="toastArea" aria-live="polite"></div>
+<script src="js/main.js" defer></script>
+</body>
+</html>

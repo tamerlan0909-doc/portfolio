@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Техника безопасности и охрана труда — Бахытхан Тамерлан</title>
+  <meta name="description" content="Безопасная работа с компьютером и периферией">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="index.html" class="logo">Тамерлан<span class="logo-star">●</span></a>
+    <nav class="site-nav" id="siteNav" aria-label="Основное меню">
+      <a href="index.html">Главная</a>
+      <a href="safety.html" class="active" aria-current="page" title="Техника безопасности и охрана труда">Безопасность</a>
+      <a href="hardware.html" title="Компьютерное оборудование и периферия">Оборудование</a>
+      <a href="software.html" title="Операционные системы и программное обеспечение">ОС и ПО</a>
+      <a href="security.html" title="Информационная безопасность">Инфобезопасность</a>
+      <a href="ux-ui.html">UX/UI</a>
+      <a href="html-css.html" title="HTML, CSS и JavaScript">HTML · CSS · JS</a>
+      <a href="reviews.html">Отзывы</a>
+    </nav>
+    <div class="topbar-tools">
+      <button type="button" class="theme-toggle" id="themeToggle" aria-pressed="false">☾ Тёмная тема</button>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav">☰ Меню</button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="page-hero-inner">
+    <div class="hero-badge">Бахытхан Тамерлан · Web Design · группа 2-135 W-D</div>
+    <h1>Техника безопасности и охрана труда</h1>
+  </div>
+</section>
+
+<main class="page-content" id="content">
+<h2 class="section-title">Техника безопасности и охрана труда</h2>
+<p class="intro">Памятки и правила безопасной работы с компьютером, периферийными устройствами и электричеством.</p>
+
+<div class="tools">
+  <label class="sr-only" for="workSearch">Поиск по работам</label>
+  <input type="search" id="workSearch" placeholder="Поиск по названию и содержанию работ…" autocomplete="off">
+  <span class="result-count" id="resultCount" aria-live="polite"></span>
+  <button type="button" class="btn secondary" id="collapseAll">Свернуть все</button>
+  <button type="button" class="btn secondary" id="expandAll">Развернуть все</button>
+</div>
+<p class="empty-message" id="emptyMessage" hidden>Ничего не найдено. Попробуйте изменить запрос.</p>
+
+<article class="entry-card" data-work>
+  <h3><span>Проверка файлов и программ перед удалением</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Проверка файлов и программ перед удалением">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Прежде чем что-то удалять с компьютера, нужно понять, зачем нужен файл, и спросить разрешения.</p>
+    <p>Ничего не удаляем сами. Сначала смотрим, для чего нужен файл, и уточняем у преподавателя, можно ли его убрать.</p><div class="table-wrap"><table class="data-table"><thead><tr><th>Файл или программа</th><th>Для чего нужен</th><th>Почему можно удалить (если разрешено)</th></tr></thead><tbody><tr><td>Временные файлы</td><td>Хранят промежуточные данные программ и системы.</td><td>Часть из них уже не нужна. Удалять лучше через штатную очистку системы.</td></tr><tr><td>Кэш браузера</td><td>Ускоряет повторную загрузку сайтов.</td><td>Кэш создаётся заново, но после очистки сайты могут открываться медленнее.</td></tr><tr><td>Старые установщики (.exe, .msi)</td><td>Файлы для установки программ.</td><td>После установки они часто не нужны, если это не единственная копия важного установщика.</td></tr><tr><td>Корзина</td><td>Хранит ранее удалённые файлы.</td><td>Её можно очистить после проверки содержимого и согласования.</td></tr><tr><td>Неиспользуемые приложения</td><td>Решают отдельные задачи пользователя.</td><td>Удаляют только после подтверждения, что программа не нужна для учёбы.</td></tr></tbody></table></div>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Организация рабочего места</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Организация рабочего места">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Что проверить на рабочем месте, чтобы не уставали глаза, спина и руки.</p>
+    <ul><li>Монитор стоит примерно на расстоянии вытянутой руки, верх экрана на уровне глаз или чуть ниже.</li><li>Спина опирается на спинку стула, ступни стоят на полу, колени согнуты примерно под прямым углом.</li><li>Клавиатура и мышь лежат рядом, предплечья расслаблены.</li><li>Свет ровный, на экране нет бликов, провода не мешают проходу.</li><li>У розеток, кабелей и корпусов устройств нет видимых повреждений.</li></ul>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Электробезопасность периферийных устройств</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Электробезопасность периферийных устройств">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Основные правила для устройств, которые подключаются к компьютеру и к розетке.</p>
+    <div class="table-wrap"><table class="data-table"><thead><tr><th>Устройство</th><th>Основные требования</th></tr></thead><tbody><tr><td>Принтер или МФУ</td><td>Исправная розетка с заземлением, не закрывать вентиляцию, перед обслуживанием отключать питание.</td></tr><tr><td>Сканер</td><td>Не ставить рядом с жидкостями, не открывать корпус, перед чисткой отключать.</td></tr><tr><td>Монитор</td><td>Не трогать вилку мокрыми руками, не закрывать вентиляционные отверстия.</td></tr><tr><td>Колонки и гарнитура</td><td>Проверять целостность кабеля, подключать без усилия, начинать с тихой громкости.</td></tr><tr><td>Внешний накопитель</td><td>Не извлекать во время записи, использовать безопасное извлечение.</td></tr></tbody></table></div>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Клавиатура и мышь: нарушения и как их исправить</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Клавиатура и мышь: нарушения и как их исправить">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Типичные ошибки при работе с клавиатурой и мышью и простые способы их исправить.</p>
+    <div class="table-wrap"><table class="data-table"><thead><tr><th>Нарушение</th><th>Как исправить</th></tr></thead><tbody><tr><td>Сильно бить по клавишам</td><td>Нажимать спокойно, без лишней силы.</td></tr><tr><td>Есть и пить над клавиатурой</td><td>Убрать напитки и еду от рабочего места.</td></tr><tr><td>Держать кисть согнутой</td><td>Поставить клавиатуру и мышь на удобную высоту, держать кисть прямо.</td></tr><tr><td>Слишком сильно сжимать мышь</td><td>Ослабить хват, двигать мышь всей кистью и предплечьем.</td></tr><tr><td>Не чистить устройства</td><td>Время от времени чистить их при отключённом питании подходящими средствами.</td></tr></tbody></table></div>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Работа за монитором в течение долгого времени</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Работа за монитором в течение долгого времени">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Что делать, чтобы длительная работа за компьютером не вредила здоровью.</p>
+    <p>Нужны удобное кресло, правильная высота стола, расстояние до экрана примерно полметра и больше и отсутствие бликов. Важно менять положение тела, делать короткие перерывы, смотреть вдаль и проветривать помещение.</p>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Безопасная замена картриджа принтера</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Безопасная замена картриджа принтера">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Порядок действий, который помогает не повредить принтер и не испачкаться.</p>
+    <ol><li>Посмотреть инструкцию к модели принтера.</li><li>Остановить печать и выключить устройство.</li><li>Дождаться, пока остынут детали, особенно у лазерного принтера.</li><li>Открыть крышку и аккуратно достать старый картридж за ручку.</li><li>Не трогать фотобарабан и контакты, не встряхивать картридж.</li><li>Снять защитные элементы с нового картриджа и вставить его по направляющим.</li><li>Закрыть крышку, включить принтер и сделать пробную печать.</li><li>Старый картридж сдать на утилизацию или переработку.</li></ol>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Сканер и МФУ: сравнение</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Сканер и МФУ: сравнение">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Чем отличаются два устройства и какие риски у каждого.</p>
+    <div class="table-wrap"><table class="data-table"><thead><tr><th>Критерий</th><th>Сканер</th><th>МФУ</th></tr></thead><tbody><tr><td>Назначение</td><td>Превращает документы и изображения в цифровой вид.</td><td>Печатает, сканирует и копирует.</td></tr><tr><td>Риски</td><td>Можно повредить стекло, защемить крышкой, есть электрические неисправности.</td><td>Те же, плюс нагрев, движущиеся механизмы, подача бумаги и расходные материалы.</td></tr><tr><td>Безопасная работа</td><td>Не давить на стекло, не разбирать корпус, перед чисткой отключать.</td><td>Не трогать горячие детали, не доставать бумагу металлическими предметами.</td></tr></tbody></table></div>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Памятка по наушникам и гарнитуре</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Памятка по наушникам и гарнитуре">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Короткие правила, чтобы беречь слух и технику.</p>
+    <ul><li>Начинать с небольшой громкости и не делать её слишком громкой.</li><li>Делать перерывы, а при звоне или боли в ушах снять наушники.</li><li>Не пользоваться устройством с повреждённым кабелем.</li><li>Не вставлять разъём с усилием, перед подключением уменьшить громкость.</li><li>Если гарнитура или зарядка ведут себя странно, отключить их и сообщить ответственному.</li></ul>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Повреждённый сетевой кабель и аварийная ситуация</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Повреждённый сетевой кабель и аварийная ситуация">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Что делать, если увидел оголённые провода, дым или искры.</p>
+    <ol><li>Не трогать оголённые провода и повреждённый разъём.</li><li>Прекратить работу и сообщить преподавателю или ответственному.</li><li>Если безопасно, выключить устройство штатной кнопкой и не вытаскивать повреждённую вилку руками.</li><li>При дыме, искрах или запахе гари отойти от оборудования и сообщить ответственному.</li><li>Отключать электричество и тушить огонь может только обученный человек и только безопасным способом.</li><li>Не включать устройство снова, пока его не проверит специалист.</li></ol><p class="warn">При дыме, искрении или запахе гари не пытайтесь тушить оборудование самостоятельно.</p>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Общая памятка по безопасности</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Общая памятка по безопасности">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Главные правила работы с оборудованием в одном месте.</p>
+    <p>Работать только на исправном оборудовании, ничего не разбирать, не закрывать вентиляцию, держать жидкости подальше, соблюдать порядок подключения и отключения, беречь слух и зрение, сообщать о неисправностях и не чинить технику под напряжением.</p>
+  </div>
+</article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-logo">Тамерлан<span>●</span></div>
+  <p>Бахытхан Тамерлан · группа 2-135 W-D</p>
+  <p>© 2026 · Учебный проект: сайт создан в образовательных целях</p>
+  <p><a href="admin.html">Вход для владельца</a></p>
+</footer>
+
+<dialog id="lightbox" class="lightbox" aria-label="Увеличенное изображение">
+  <img src="" alt="">
+  <p></p>
+  <button type="button" class="btn" data-close>Закрыть</button>
+</dialog>
+<script src="js/main.js" defer></script>
+</body>
+</html>

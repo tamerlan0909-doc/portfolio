@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Операционные системы и программное обеспечение — Бахытхан Тамерлан</title>
+  <meta name="description" content="Установка систем и программ, лицензии">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="index.html" class="logo">Тамерлан<span class="logo-star">●</span></a>
+    <nav class="site-nav" id="siteNav" aria-label="Основное меню">
+      <a href="index.html">Главная</a>
+      <a href="safety.html" title="Техника безопасности и охрана труда">Безопасность</a>
+      <a href="hardware.html" title="Компьютерное оборудование и периферия">Оборудование</a>
+      <a href="software.html" class="active" aria-current="page" title="Операционные системы и программное обеспечение">ОС и ПО</a>
+      <a href="security.html" title="Информационная безопасность">Инфобезопасность</a>
+      <a href="ux-ui.html">UX/UI</a>
+      <a href="html-css.html" title="HTML, CSS и JavaScript">HTML · CSS · JS</a>
+      <a href="reviews.html">Отзывы</a>
+    </nav>
+    <div class="topbar-tools">
+      <button type="button" class="theme-toggle" id="themeToggle" aria-pressed="false">☾ Тёмная тема</button>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav">☰ Меню</button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="page-hero-inner">
+    <div class="hero-badge">Бахытхан Тамерлан · Web Design · группа 2-135 W-D</div>
+    <h1>Операционные системы и программное обеспечение</h1>
+  </div>
+</section>
+
+<main class="page-content" id="content">
+<h2 class="section-title">Операционные системы и программное обеспечение</h2>
+<p class="intro">Операционные системы, установка и настройка, программы и лицензии.</p>
+
+<div class="tools">
+  <label class="sr-only" for="workSearch">Поиск по работам</label>
+  <input type="search" id="workSearch" placeholder="Поиск по названию и содержанию работ…" autocomplete="off">
+  <span class="result-count" id="resultCount" aria-live="polite"></span>
+  <button type="button" class="btn secondary" id="collapseAll">Свернуть все</button>
+  <button type="button" class="btn secondary" id="expandAll">Развернуть все</button>
+</div>
+<p class="empty-message" id="emptyMessage" hidden>Ничего не найдено. Попробуйте изменить запрос.</p>
+
+<article class="entry-card" data-work>
+  <h3><span>Сравнение операционных систем</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Сравнение операционных систем">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Три популярные системы и чем они отличаются.</p>
+    <div class="table-wrap"><table class="data-table"><thead><tr><th>ОС</th><th>Преимущества</th><th>Особенности</th></tr></thead><tbody><tr><td>Windows</td><td>Широкая совместимость с программами и играми.</td><td>Для полной активации нужна лицензия, система очень популярна.</td></tr><tr><td>Linux (Ubuntu)</td><td>Бесплатная, открытая, гибко настраивается.</td><td>Некоторых коммерческих программ может не быть.</td></tr><tr><td>macOS</td><td>Хорошо оптимизирована под компьютеры Apple.</td><td>Официально ставится на поддерживаемые устройства Apple.</td></tr></tbody></table></div>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Основные функции операционной системы</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Основные функции операционной системы">−</button></h3>
+  <div class="card-body">
+    <p class="explain">За что отвечает ОС, кроме того, что мы видим на экране.</p>
+    <p>Управление процессами, управление памятью, работа с файлами, управление устройствами и драйверами, интерфейс пользователя, безопасность и учётные записи, работа с сетью.</p>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Системные требования</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Системные требования">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Почему перед установкой нужно сверить характеристики компьютера.</p>
+    <p>Требования зависят от версии ОС. Перед установкой нужно сверить процессор, объём ОЗУ, свободное место, графику, разрядность и требования к безопасности на официальном сайте разработчика.</p>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Подготовка компьютера к установке ОС</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Подготовка компьютера к установке ОС">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Что сделать заранее, чтобы установка прошла без потери данных.</p>
+    <ol><li>Сохранить личные файлы на отдельный носитель.</li><li>Проверить, подходит ли оборудование для выбранной ОС.</li><li>Подготовить установочный образ из официального источника.</li><li>Проверить, что накопитель исправен и есть питание.</li><li>Подготовить лицензионный ключ, если он нужен.</li></ol>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Способы установки и загрузочная флешка</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Способы установки и загрузочная флешка">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Откуда можно ставить ОС и как сделать загрузочную флешку.</p>
+    <p>ОС можно установить с USB-накопителя, с оптического диска (если он поддерживается) или по сети. Для загрузочной флешки скачивают официальный ISO-образ и записывают его официальной утилитой или проверенной программой.</p><p class="warn">Запись образа обычно стирает все данные на флешке.</p>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>BIOS и UEFI</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: BIOS и UEFI">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Основные настройки, которые встречаются перед установкой системы.</p>
+    <ul><li><strong>Boot Order:</strong> порядок загрузки устройств.</li><li><strong>UEFI или Legacy:</strong> режим загрузки.</li><li><strong>Secure Boot:</strong> проверка доверенной загрузки.</li><li><strong>TPM:</strong> модуль безопасности, если он поддерживается.</li><li><strong>SATA Mode:</strong> режим работы контроллера накопителей.</li></ul>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Разделы диска и файловые системы</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Разделы диска и файловые системы">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Из каких частей может состоять диск и какие файловые системы где используют.</p>
+    <p>Пример разметки: раздел EFI для загрузки, основной раздел ОС, раздел для данных и служебные разделы восстановления.</p><div class="table-wrap"><table class="data-table"><thead><tr><th>Файловая система</th><th>Где применяется</th></tr></thead><tbody><tr><td>FAT32</td><td>Часто используется для раздела EFI.</td></tr><tr><td>NTFS</td><td>Основная система для Windows.</td></tr><tr><td>ext4</td><td>Распространённая файловая система Linux.</td></tr><tr><td>exFAT</td><td>Удобна для обмена файлами между разными ОС.</td></tr></tbody></table></div>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Установка и первичная настройка Windows</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Установка и первичная настройка Windows">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Порядок установки системы и что сделать сразу после неё.</p>
+    <ol><li>Загрузиться с установочной флешки.</li><li>Выбрать язык и параметры установки.</li><li>Начать установку и выбрать подходящий вариант.</li><li>Выбрать диск и раздел только после проверки резервной копии.</li><li>Дождаться копирования файлов и перезагрузки.</li><li>Создать учётную запись и задать надёжный пароль.</li><li>Подключить сеть, поставить обновления и драйверы.</li><li>Проверить звук, сеть, графику, принтер и другие устройства.</li></ol>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Установка ОС на виртуальную машину</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Установка ОС на виртуальную машину">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Как поставить вторую систему в программе, не затрагивая основной компьютер.</p>
+    <p>Пример выбранного варианта: VirtualBox и Ubuntu Linux. Понадобятся ISO-образ Ubuntu с официального сайта и установленная программа VirtualBox.</p><ol><li>Установить VirtualBox с официального сайта разработчика.</li><li>Скачать ISO-образ Ubuntu с официального сайта.</li><li>Открыть VirtualBox и нажать «Создать».</li><li>Указать имя виртуальной машины и тип Linux.</li><li>Выделить ресурсы, например 2 ядра процессора и 4 ГБ ОЗУ, если компьютер позволяет.</li><li>Создать виртуальный диск подходящего размера.</li><li>Подключить ISO-образ в настройках виртуального привода.</li><li>Запустить машину и выбрать установку Ubuntu.</li><li>Пройти шаги установщика: язык, раскладка, пользователь.</li><li>После установки перезапустить машину и проверить запуск системы.</li></ol>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Восстановление работы приложения</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Восстановление работы приложения">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Что пробовать по порядку, если программа зависает или не запускается.</p>
+    <ol><li>Перезапустить приложение и компьютер.</li><li>Проверить обновления и системные требования.</li><li>Закрыть зависшие процессы.</li><li>Воспользоваться штатным восстановлением или изменением программы.</li><li>Если не помогло, удалить и установить заново из официального источника.</li></ol>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Типичные ошибки при установке программ</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Типичные ошибки при установке программ">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Какие ошибки встречаются чаще всего и как их исправить.</p>
+    <div class="table-wrap"><table class="data-table"><thead><tr><th>Ошибка</th><th>Причина</th><th>Решение</th></tr></thead><tbody><tr><td>Недостаточно места</td><td>Мало свободного места на диске.</td><td>Освободить место после проверки файлов.</td></tr><tr><td>Несовместимая версия</td><td>Программа не подходит ОС или разрядности.</td><td>Скачать подходящую версию.</td></tr><tr><td>Нет прав</td><td>Ограниченная учётная запись.</td><td>Обратиться к администратору.</td></tr><tr><td>Повреждённый установщик</td><td>Файл скачался не полностью.</td><td>Скачать заново с сайта разработчика.</td></tr></tbody></table></div>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Установка офисных и прикладных программ</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Установка офисных и прикладных программ">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Общий порядок, который подходит для большинства программ.</p>
+    <p>Перед установкой проверить требования и свободное место, скачать установщик с официального сайта, закрыть лишние программы, запустить установку, выбрать компоненты и завершить настройку. После установки открыть программу, проверить основные функции и обновить её.</p>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Программы для работы с PDF</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Программы для работы с PDF">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Какие бывают программы и как выбрать подходящую.</p>
+    <p>Adobe Acrobat Reader подходит для просмотра и пометок, браузеры тоже открывают PDF, а PDF24 и другие редакторы дают больше возможностей. Выбор зависит от того, нужно ли только читать документ или изменять его.</p>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Программы для видеоконференций, аудио и видео</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Программы для видеоконференций, аудио и видео">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Какие программы используют для связи, записи и просмотра.</p>
+    <p>Для видеосвязи используют Zoom, Microsoft Teams и Google Meet. Для аудио и видео подходят Audacity, VLC, OBS Studio и видеоредакторы. Программы нужно скачивать с официальных сайтов или из доверенных магазинов приложений.</p>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Лицензионное и нелицензионное программное обеспечение</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Лицензионное и нелицензионное программное обеспечение">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Чем отличаются эти два вида ПО и почему лучше выбирать лицензионное.</p>
+    <div class="table-wrap"><table class="data-table"><thead><tr><th>Критерий</th><th>Лицензионное</th><th>Нелицензионное</th></tr></thead><tbody><tr><td>Право использования</td><td>Соответствует условиям лицензии.</td><td>Используется с нарушением условий.</td></tr><tr><td>Обновления</td><td>Обычно приходят официально.</td><td>Могут быть недоступны или небезопасны.</td></tr><tr><td>Безопасность</td><td>Можно получить поддержку разработчика.</td><td>Возможны вредоносные изменения.</td></tr><tr><td>Поддержка</td><td>Есть официальная поддержка по условиям продукта.</td><td>Обычно её нет.</td></tr></tbody></table></div>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Безопасная установка программ</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Безопасная установка программ">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Порядок, который помогает не установить лишнего и не нарушить закон.</p>
+    <p>Проверить лицензию и системные требования, перейти на официальный сайт, скачать установщик, проверить издателя, установить, активировать законным способом и обновить. Использовать нелицензионное ПО не стоит: лучше выбрать бесплатную или пробную законную альтернативу.</p>
+  </div>
+</article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-logo">Тамерлан<span>●</span></div>
+  <p>Бахытхан Тамерлан · группа 2-135 W-D</p>
+  <p>© 2026 · Учебный проект: сайт создан в образовательных целях</p>
+  <p><a href="admin.html">Вход для владельца</a></p>
+</footer>
+
+<dialog id="lightbox" class="lightbox" aria-label="Увеличенное изображение">
+  <img src="" alt="">
+  <p></p>
+  <button type="button" class="btn" data-close>Закрыть</button>
+</dialog>
+<script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML, CSS и JavaScript — Бахытхан Тамерлан</title>
+  <meta name="description" content="Используемые HTML-элементы, CSS-свойства и JavaScript">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="index.html" class="logo">Тамерлан<span class="logo-star">●</span></a>
+    <nav class="site-nav" id="siteNav" aria-label="Основное меню">
+      <a href="index.html">Главная</a>
+      <a href="safety.html" title="Техника безопасности и охрана труда">Безопасность</a>
+      <a href="hardware.html" title="Компьютерное оборудование и периферия">Оборудование</a>
+      <a href="software.html" title="Операционные системы и программное обеспечение">ОС и ПО</a>
+      <a href="security.html" title="Информационная безопасность">Инфобезопасность</a>
+      <a href="ux-ui.html">UX/UI</a>
+      <a href="html-css.html" class="active" aria-current="page" title="HTML, CSS и JavaScript">HTML · CSS · JS</a>
+      <a href="reviews.html">Отзывы</a>
+    </nav>
+    <div class="topbar-tools">
+      <button type="button" class="theme-toggle" id="themeToggle" aria-pressed="false">☾ Тёмная тема</button>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav">☰ Меню</button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="page-hero-inner">
+    <div class="hero-badge">Бахытхан Тамерлан · Web Design · группа 2-135 W-D</div>
+    <h1>HTML, CSS и JavaScript</h1>
+  </div>
+</section>
+
+<main class="page-content" id="content">
+<h2 class="section-title">Технологии сайта</h2>
+<p class="intro">Сайт написан на чистых HTML, CSS и JavaScript без конструкторов. Разметка, стили и скрипты лежат в отдельных файлах: страницы <code>*.html</code>, стили <code>css/styles.css</code>, скрипты в папке <code>js/</code>. Данные отзывов хранятся в базе Supabase. Ниже — 15 групп HTML-элементов, 12 CSS-свойств и 5 функций JavaScript с кусочками кода из самого сайта.</p>
+
+<h2 class="section-title">HTML-элементы</h2>
+<article class="entry-card" data-work>
+  <h3><span>&lt;header&gt;</span></h3>
+  <p class="explain">Верхняя панель страницы: логотип, меню и кнопка смены темы.</p>
+  <pre class="code-block"><code>&lt;header class=&quot;topbar&quot;&gt;</code></pre>
+</article>
+<article class="entry-card" data-work>
+  <h3><span>&lt;nav&gt;</span></h3>
+  <p class="explain">Блок навигации по разделам сайта.</p>
+  <pre class="code-block"><code>&lt;nav class=&quot;site-nav&quot; id=&quot;siteNav&quot; aria-label=&quot;Основное меню&quot;&gt;</code></pre>
+</article>
+<article class="entry-card" data-work>
+  <h3><span>&lt;main&gt;</span></h3>
+  <p class="explain">Основное содержимое страницы, уникальное для неё.</p>
+  <pre class="code-block"><code>&lt;main class=&quot;page-content&quot; id=&quot;content&quot;&gt;</code></pre>
+</article>
+<article class="entry-card" data-work>
+  <h3><span>&lt;article&gt;</span></h3>
+  <p class="explain">Самостоятельный блок: карточка с работой.</p>
+  <pre class="code-block"><code>&lt;article class=&quot;entry-card&quot; data-work&gt;</code></pre>
+</article>
+<article class="entry-card" data-work>
+  <h3><span>&lt;h1–h3&gt;</span></h3>
+  <p class="explain">Заголовки трёх уровней: страница, раздел, карточка.</p>
+  <pre class="code-block"><code>&lt;h2 class=&quot;section-title&quot;&gt;</code></pre>
+</article>
+<article class="entry-card" data-work>
+  <h3><span>&lt;table, tr, th, td&gt;</span></h3>
+  <p class="explain">Таблицы для сравнений и результатов.</p>
+  <pre class="code-block"><code>&lt;tr&gt;&lt;th&gt;Критерий&lt;/th&gt;&lt;th&gt;Windows&lt;/th&gt;&lt;th&gt;macOS&lt;/th&gt;&lt;th&gt;Linux&lt;/th&gt;&lt;/tr&gt;</code></pre>
+</article>
+<article class="entry-card" data-work>
+  <h3><span>&lt;ol, ul, li&gt;</span></h3>
+  <p class="explain">Нумерованные и маркированные списки шагов и правил.</p>
+  <pre class="code-block"><code>&lt;li&gt;Скачать ISO с официального сайта.&lt;/li&gt;</code></pre>
+</article>
+<article class="entry-card" data-work>
+  <h3><span>&lt;img&gt;</span></h3>
+  <p class="explain">Схемы и скриншоты; alt-текст описывает картинку.</p>
+  <pre class="code-block"><code>&lt;img src=&quot;images/backup-321.svg&quot; alt=&quot;Схема правила 3-2-1 для резервных копий&quot; loading=&quot;lazy&quot;&gt;</code></pre>
+</article>
+<article class="entry-card" data-work>
+  <h3><span>&lt;form&gt;</span></h3>
+  <p class="explain">Форма отзыва, данные из которой уходят в базу.</p>
+  <pre class="code-block"><code>&lt;form class=&quot;form-card&quot; id=&quot;reviewForm&quot; novalidate&gt;</code></pre>
+</article>
+<article class="entry-card" data-work>
+  <h3><span>&lt;input, label&gt;</span></h3>
+  <p class="explain">Поле ввода и подпись к нему.</p>
+  <pre class="code-block"><code>&lt;input type=&quot;email&quot; id=&quot;email&quot; name=&quot;email&quot; required maxlength=&quot;100&quot; autocomplete=&quot;email&quot;&gt;</code></pre>
+</article>
+<article class="entry-card" data-work>
+  <h3><span>&lt;select, textarea&gt;</span></h3>
+  <p class="explain">Выпадающий список темы и поле для текста отзыва.</p>
+  <pre class="code-block"><code>&lt;textarea id=&quot;message&quot; name=&quot;message&quot; required maxlength=&quot;500&quot; rows=&quot;5&quot;&gt;&lt;/textarea&gt;</code></pre>
+</article>
+<article class="entry-card" data-work>
+  <h3><span>&lt;button&gt;</span></h3>
+  <p class="explain">Кнопки отправки формы, смены темы, сворачивания.</p>
+  <pre class="code-block"><code>&lt;button type=&quot;submit&quot; class=&quot;btn&quot;&gt;Отправить отзыв&lt;/button&gt;</code></pre>
+</article>
+<article class="entry-card" data-work>
+  <h3><span>&lt;dialog&gt;</span></h3>
+  <p class="explain">Модальное окно для увеличения картинки.</p>
+  <pre class="code-block"><code>&lt;dialog id=&quot;lightbox&quot; class=&quot;lightbox&quot; aria-label=&quot;Увеличенное изображение&quot;&gt;</code></pre>
+</article>
+<article class="entry-card" data-work>
+  <h3><span>&lt;footer&gt;</span></h3>
+  <p class="explain">Подвал: автор, группа, год и подпись об учебном проекте.</p>
+  <pre class="code-block"><code>&lt;footer class=&quot;site-footer&quot;&gt;</code></pre>
+</article>
+<article class="entry-card" data-work>
+  <h3><span>&lt;a&gt;</span></h3>
+  <p class="explain">Ссылки между страницами и на внешние ресурсы.</p>
+  <pre class="code-block"><code>&lt;a href=&quot;software.html&quot;&gt;ОС и ПО&lt;/a&gt;</code></pre>
+</article>
+
+<h2 class="section-title">CSS-свойства</h2>
+<article class="entry-card" data-work>
+  <h3><span>display: flex</span></h3>
+  <p class="explain">Располагает элементы в строку; на нём построено меню.</p>
+  <p><strong>Как повлияло на сайт:</strong> Пункты меню стоят в одну строку, а на узком экране прячутся за кнопку.</p>
+  <pre class="code-block"><code>.site-nav { display: flex; flex-wrap: nowrap; gap: 2px; margin: 0; padding: 0; }</code></pre>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>display: grid</span></h3>
+  <p class="explain">Делит блок на колонки; нужен для сетки карточек.</p>
+  <p><strong>Как повлияло на сайт:</strong> Карточки разделов стоят в сетке из колонок: одни шире, другие уже. На узких экранах они перестраиваются в две колонки и в одну.</p>
+  <pre class="code-block"><code>.card-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 20px; margin: 0 0 40px; }</code></pre>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>box-shadow</span></h3>
+  <p class="explain">Рисует тень вокруг блока.</p>
+  <p><strong>Как повлияло на сайт:</strong> Карточки и верхняя панель отбрасывают мягкую голубоватую тень, поэтому как будто парят над фоном.</p>
+  <pre class="code-block"><code>box-shadow: 0 10px 30px rgba(24, 64, 110, 0.12);</code></pre>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>border</span></h3>
+  <p class="explain">Задаёт рамку элемента.</p>
+  <p><strong>Как повлияло на сайт:</strong> Тонкая полупрозрачная рамка очерчивает стеклянные карточки, не перегружая страницу.</p>
+  <pre class="code-block"><code>border: 1px solid var(--border);</code></pre>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>transition и transform</span></h3>
+  <p class="explain">Плавно меняют положение элемента при наведении.</p>
+  <p><strong>Как повлияло на сайт:</strong> Карточка раздела приподнимается и подсвечивает рамку при наведении. Так видно, что на неё можно нажать.</p>
+  <pre class="code-block"><code>transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;</code></pre>
+  <pre class="code-block"><code>.topic-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); border-color: var(--accent); }</code></pre>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Пользовательские свойства (--)</span></h3>
+  <p class="explain">Хранят значения, которые можно переиспользовать, в том числе для тёмной темы.</p>
+  <p><strong>Как повлияло на сайт:</strong> Цвета объявлены один раз; тёмная тема просто подменяет их.</p>
+  <pre class="code-block"><code>--accent: #0e8c93;</code></pre>
+  <pre class="code-block"><code>[data-theme=&quot;dark&quot;] {
+  color-scheme: dark;
+  --bg: #08131f;</code></pre>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>clamp()</span></h3>
+  <p class="explain">Ограничивает размер значением «минимум — желаемое — максимум».</p>
+  <p><strong>Как повлияло на сайт:</strong> Заголовок страницы плавно становится больше или меньше вместе с шириной окна.</p>
+  <pre class="code-block"><code>font-size: clamp(2rem, 5vw, 3.7rem);</code></pre>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>@media</span></h3>
+  <p class="explain">Применяет правила только при нужных условиях, например на узком экране.</p>
+  <p><strong>Как повлияло на сайт:</strong> На телефоне меняются отступы и размер шрифта, а карточки встают в одну колонку.</p>
+  <pre class="code-block"><code>@media (max-width: 700px) {
+  body { font-size: 15px; }</code></pre>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>position: fixed</span></h3>
+  <p class="explain">Закрепляет элемент в одном месте экрана.</p>
+  <p><strong>Как повлияло на сайт:</strong> Верхняя панель-пилюля с меню остаётся на месте, когда страница прокручивается.</p>
+  <pre class="code-block"><code>.topbar {
+  position: fixed;
+  top: 14px;</code></pre>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>overflow-x</span></h3>
+  <p class="explain">Управляет тем, что происходит с содержимым, не помещающимся по ширине.</p>
+  <p><strong>Как повлияло на сайт:</strong> Широкая таблица в админ-панели прокручивается, а не ломает страницу.</p>
+  <pre class="code-block"><code>.admin-table-wrap { overflow-x: auto; margin: 0 0 30px; }</code></pre>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>radial-gradient</span></h3>
+  <p class="explain">Рисует фон из плавного цветового перехода.</p>
+  <p><strong>Как повлияло на сайт:</strong> Фон всего сайта — три размытых цветных пятна, нарисованных градиентами, обычных картинок нет.</p>
+  <pre class="code-block"><code>radial-gradient(40vw 40vw at 8% 6%, var(--blob-1), transparent 70%),</code></pre>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>text-transform</span></h3>
+  <p class="explain">Меняет регистр букв без изменения текста в HTML.</p>
+  <p><strong>Как повлияло на сайт:</strong> Подписи в карточке «Специальность, Курс, Группа» на главной отображаются прописными буквами.</p>
+  <pre class="code-block"><code>letter-spacing: 0.1em;
+  text-transform: uppercase;</code></pre>
+</article>
+
+<h2 class="section-title">JavaScript и интерактивность</h2>
+<article class="entry-card" data-work>
+  <h3><span>Переключение светлой и тёмной темы</span></h3>
+  <p class="explain">Кнопка в верхней панели меняет атрибут data-theme у страницы, а выбор сохраняется в браузере.</p>
+  <pre class="code-block"><code>document.documentElement.setAttribute(&#x27;data-theme&#x27;, theme);</code></pre>
+</article>
+<article class="entry-card" data-work>
+  <h3><span>Поиск работ по названию и тексту</span></h3>
+  <p class="explain">Скрывает карточки, где нет введённой фразы, подсвечивает совпадения и показывает счётчик.</p>
+  <pre class="code-block"><code>card.hidden = !match;</code></pre>
+</article>
+<article class="entry-card" data-work>
+  <h3><span>Показ и скрытие содержимого карточек</span></h3>
+  <p class="explain">Кнопки «−/+» и «Свернуть все» меняют состояние карточек.</p>
+  <pre class="code-block"><code>card.classList.toggle(&#x27;collapsed&#x27;, collapsed);</code></pre>
+</article>
+<article class="entry-card" data-work>
+  <h3><span>Окно с увеличенным изображением</span></h3>
+  <p class="explain">Нажатие на схему или скриншот открывает его в модальном окне.</p>
+  <pre class="code-block"><code>dlg.showModal();</code></pre>
+</article>
+<article class="entry-card" data-work>
+  <h3><span>Форма отзывов с проверкой и базой данных</span></h3>
+  <p class="explain">Проверяет поля, сохраняет отзыв в Supabase, показывает уведомление и очищает форму.</p>
+  <pre class="code-block"><code>window.DB.client.from(&#x27;reviews&#x27;).insert([result.clean])</code></pre>
+</article>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-logo">Тамерлан<span>●</span></div>
+  <p>Бахытхан Тамерлан · группа 2-135 W-D</p>
+  <p>© 2026 · Учебный проект: сайт создан в образовательных целях</p>
+  <p><a href="admin.html">Вход для владельца</a></p>
+</footer>
+<div class="toast-area" id="toastArea" aria-live="polite"></div>
+<script src="js/main.js" defer></script>
+</body>
+</html>

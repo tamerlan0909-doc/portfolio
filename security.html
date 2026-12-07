@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Информационная безопасность — Бахытхан Тамерлан</title>
+  <meta name="description" content="Антивирусы, защита и резервные копии">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="index.html" class="logo">Тамерлан<span class="logo-star">●</span></a>
+    <nav class="site-nav" id="siteNav" aria-label="Основное меню">
+      <a href="index.html">Главная</a>
+      <a href="safety.html" title="Техника безопасности и охрана труда">Безопасность</a>
+      <a href="hardware.html" title="Компьютерное оборудование и периферия">Оборудование</a>
+      <a href="software.html" title="Операционные системы и программное обеспечение">ОС и ПО</a>
+      <a href="security.html" class="active" aria-current="page" title="Информационная безопасность">Инфобезопасность</a>
+      <a href="ux-ui.html">UX/UI</a>
+      <a href="html-css.html" title="HTML, CSS и JavaScript">HTML · CSS · JS</a>
+      <a href="reviews.html">Отзывы</a>
+    </nav>
+    <div class="topbar-tools">
+      <button type="button" class="theme-toggle" id="themeToggle" aria-pressed="false">☾ Тёмная тема</button>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav">☰ Меню</button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="page-hero-inner">
+    <div class="hero-badge">Бахытхан Тамерлан · Web Design · группа 2-135 W-D</div>
+    <h1>Информационная безопасность</h1>
+  </div>
+</section>
+
+<main class="page-content" id="content">
+<h2 class="section-title">Информационная безопасность</h2>
+<p class="intro">Защита компьютера и данных, резервное копирование и восстановление.</p>
+
+<div class="tools">
+  <label class="sr-only" for="workSearch">Поиск по работам</label>
+  <input type="search" id="workSearch" placeholder="Поиск по названию и содержанию работ…" autocomplete="off">
+  <span class="result-count" id="resultCount" aria-live="polite"></span>
+  <button type="button" class="btn secondary" id="collapseAll">Свернуть все</button>
+  <button type="button" class="btn secondary" id="expandAll">Развернуть все</button>
+</div>
+<p class="empty-message" id="emptyMessage" hidden>Ничего не найдено. Попробуйте изменить запрос.</p>
+
+<article class="entry-card" data-work>
+  <h3><span>Функции антивируса</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Функции антивируса">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Что умеет антивирус и зачем нужна каждая функция.</p>
+    <div class="table-wrap"><table class="data-table"><thead><tr><th>Функция</th><th>Назначение</th></tr></thead><tbody><tr><td>Проверка файлов</td><td>Ищет вредоносные объекты.</td></tr><tr><td>Защита в реальном времени</td><td>Проверяет файлы при открытии и запуске.</td></tr><tr><td>Веб-защита</td><td>Предупреждает о вредных сайтах и загрузках.</td></tr><tr><td>Карантин</td><td>Изолирует подозрительные объекты.</td></tr><tr><td>Обновление баз</td><td>Получает сведения о новых угрозах.</td></tr></tbody></table></div>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Защита компьютера</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Защита компьютера">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Простые привычки, которые сильно снижают риск заражения.</p>
+    <ul><li>Обновлять ОС и приложения.</li><li>Использовать антивирус и брандмауэр.</li><li>Не открывать подозрительные вложения и не запускать сомнительные программы.</li><li>Работать под обычной учётной записью, а не всё время с правами администратора.</li><li>Проверять, что защита в реальном времени включена, базы обновляются и проверки проходят.</li></ul>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Угрозы информационной безопасности и защита от них</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Угрозы информационной безопасности и защита от них">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Основные угрозы и что против них помогает.</p>
+    <div class="table-wrap"><table class="data-table"><thead><tr><th>Угроза</th><th>Защита</th></tr></thead><tbody><tr><td>Вирусы и трояны</td><td>Антивирус, обновления, установка только из официальных источников.</td></tr><tr><td>Фишинг</td><td>Проверять адрес сайта, осторожно относиться к ссылкам и вложениям.</td></tr><tr><td>Кража пароля</td><td>Уникальные пароли и многофакторная аутентификация.</td></tr><tr><td>Потеря данных</td><td>Регулярные резервные копии.</td></tr><tr><td>Несанкционированный доступ</td><td>Блокировка экрана, ограничение прав, шифрование.</td></tr></tbody></table></div>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Внешние накопители</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Внешние накопители">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Как безопасно пользоваться флешками и внешними дисками.</p>
+    <div class="table-wrap"><table class="data-table"><thead><tr><th>Правило</th><th>Зачем нужно</th></tr></thead><tbody><tr><td>Проверять накопитель антивирусом</td><td>Снижает риск заражения компьютера.</td></tr><tr><td>Не подключать неизвестные USB-устройства</td><td>Они могут содержать вредоносные файлы или притворяться клавиатурой.</td></tr><tr><td>Извлекать безопасно</td><td>Даёт закончить запись и закрыть операции с файлами.</td></tr><tr><td>Хранить резервную копию важных файлов</td><td>Помогает восстановить данные при потере или поломке.</td></tr><tr><td>Использовать шифрование</td><td>Защищает информацию, если накопитель потерялся.</td></tr></tbody></table></div>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Резервное копирование</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Резервное копирование">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Как хранить копии данных, чтобы их можно было восстановить.</p>
+    <div class="schema"><img src="images/backup-321.svg" alt="Схема правила 3-2-1: три копии данных на двух типах носителей, одна из них хранится отдельно" loading="lazy"></div><p class="hint">Нажмите на картинку, чтобы увеличить её.</p><p>Рекомендуют правило 3-2-1: три копии данных на двух разных типах носителей, и одна копия хранится отдельно от основного устройства. Копировать важные папки лучше автоматически, время от времени делать полную копию системы и проверять, что восстановление работает. Для копий подходят встроенные средства ОС, внешние диски и облачные хранилища.</p>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Восстановление потерянных данных</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Восстановление потерянных данных">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Что делать, если файлы пропали.</p>
+    <p>Сразу прекратить запись на накопитель, посмотреть корзину и резервные копии. Если повреждение серьёзное, лучше обратиться к специалисту, чтобы не потерять данные окончательно.</p>
+  </div>
+</article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-logo">Тамерлан<span>●</span></div>
+  <p>Бахытхан Тамерлан · группа 2-135 W-D</p>
+  <p>© 2026 · Учебный проект: сайт создан в образовательных целях</p>
+  <p><a href="admin.html">Вход для владельца</a></p>
+</footer>
+
+<dialog id="lightbox" class="lightbox" aria-label="Увеличенное изображение">
+  <img src="" alt="">
+  <p></p>
+  <button type="button" class="btn" data-close>Закрыть</button>
+</dialog>
+<script src="js/main.js" defer></script>
+</body>
+</html>

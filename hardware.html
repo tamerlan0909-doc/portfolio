@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Компьютерное оборудование и периферия — Бахытхан Тамерлан</title>
+  <meta name="description" content="Устройства компьютера, диагностика, обслуживание">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="index.html" class="logo">Тамерлан<span class="logo-star">●</span></a>
+    <nav class="site-nav" id="siteNav" aria-label="Основное меню">
+      <a href="index.html">Главная</a>
+      <a href="safety.html" title="Техника безопасности и охрана труда">Безопасность</a>
+      <a href="hardware.html" class="active" aria-current="page" title="Компьютерное оборудование и периферия">Оборудование</a>
+      <a href="software.html" title="Операционные системы и программное обеспечение">ОС и ПО</a>
+      <a href="security.html" title="Информационная безопасность">Инфобезопасность</a>
+      <a href="ux-ui.html">UX/UI</a>
+      <a href="html-css.html" title="HTML, CSS и JavaScript">HTML · CSS · JS</a>
+      <a href="reviews.html">Отзывы</a>
+    </nav>
+    <div class="topbar-tools">
+      <button type="button" class="theme-toggle" id="themeToggle" aria-pressed="false">☾ Тёмная тема</button>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav">☰ Меню</button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="page-hero-inner">
+    <div class="hero-badge">Бахытхан Тамерлан · Web Design · группа 2-135 W-D</div>
+    <h1>Компьютерное оборудование и периферия</h1>
+  </div>
+</section>
+
+<main class="page-content" id="content">
+<h2 class="section-title">Компьютерное оборудование и периферия</h2>
+<p class="intro">Состав компьютера, схемы, диагностика и профилактика, подбор комплектующих.</p>
+
+<div class="tools">
+  <label class="sr-only" for="workSearch">Поиск по работам</label>
+  <input type="search" id="workSearch" placeholder="Поиск по названию и содержанию работ…" autocomplete="off">
+  <span class="result-count" id="resultCount" aria-live="polite"></span>
+  <button type="button" class="btn secondary" id="collapseAll">Свернуть все</button>
+  <button type="button" class="btn secondary" id="expandAll">Развернуть все</button>
+</div>
+<p class="empty-message" id="emptyMessage" hidden>Ничего не найдено. Попробуйте изменить запрос.</p>
+
+<article class="entry-card" data-work>
+  <h3><span>Внутренние и внешние устройства компьютера</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Внутренние и внешние устройства компьютера">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Список основных устройств и того, за что каждое отвечает.</p>
+    <div class="table-wrap"><table class="data-table"><thead><tr><th>Тип</th><th>Устройство</th><th>Назначение</th></tr></thead><tbody><tr><td>Внутреннее</td><td>Материнская плата</td><td>Соединяет компоненты компьютера.</td></tr><tr><td>Внутреннее</td><td>Процессор (CPU)</td><td>Выполняет вычисления и команды программ.</td></tr><tr><td>Внутреннее</td><td>Оперативная память (ОЗУ)</td><td>Временно хранит данные запущенных программ.</td></tr><tr><td>Внутреннее</td><td>SSD или HDD</td><td>Долго хранит файлы и систему.</td></tr><tr><td>Внутреннее</td><td>Видеокарта (GPU)</td><td>Обрабатывает графику.</td></tr><tr><td>Внутреннее</td><td>Блок питания</td><td>Подаёт на компоненты нужное питание.</td></tr><tr><td>Внешнее</td><td>Монитор</td><td>Показывает изображение.</td></tr><tr><td>Внешнее</td><td>Клавиатура и мышь</td><td>Вводят команды и данные.</td></tr><tr><td>Внешнее</td><td>Принтер и сканер</td><td>Печатают и оцифровывают документы.</td></tr><tr><td>Внешнее</td><td>Веб-камера, микрофон, колонки</td><td>Дают видео- и аудиосвязь.</td></tr></tbody></table></div>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Схема системной платы</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Схема системной платы">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Схема показывает, какие основные разъёмы и узлы есть на материнской плате.</p>
+    <div class="schema"><img src="images/motherboard.svg" alt="Схема системной платы: сокет процессора, слоты памяти, PCI Express, M.2 и SATA, чипсет, питание ATX и задняя панель" loading="lazy"></div><p class="hint">Нажмите на картинку, чтобы увеличить её.</p><p>Процессор ставится в сокет, оперативная память в слоты DIMM, видеокарта в PCI Express, накопители подключаются через M.2 или SATA. Чипсет отвечает за обмен данными, питание приходит через разъём ATX, а USB, звук, сеть и видеовыходы собраны на задней панели.</p>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Процессоры: основные параметры</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Процессоры: основные параметры">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Какие характеристики процессора нужно смотреть и что они значат.</p>
+    <div class="table-wrap"><table class="data-table"><thead><tr><th>Параметр</th><th>Что означает</th></tr></thead><tbody><tr><td>Количество ядер и потоков</td><td>Влияет на то, сколько задач процессор выполняет одновременно.</td></tr><tr><td>Частота</td><td>Показывает, сколько тактов процессор делает за секунду. Сама по себе она не определяет скорость.</td></tr><tr><td>Кэш</td><td>Быстрая память для данных, которые нужны чаще всего.</td></tr><tr><td>Сокет и поколение</td><td>Определяют, подойдёт ли процессор к материнской плате.</td></tr><tr><td>Энергопотребление</td><td>Влияет на требования к охлаждению и питанию.</td></tr></tbody></table></div>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Оперативная память: типы</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Оперативная память: типы">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Сравнение поколений оперативной памяти и где они используются.</p>
+    <div class="table-wrap"><table class="data-table"><thead><tr><th>Тип ОЗУ</th><th>Особенности</th><th>Применение</th></tr></thead><tbody><tr><td>DDR3</td><td>Старый стандарт, скорость ниже.</td><td>Старые компьютеры.</td></tr><tr><td>DDR4</td><td>Распространённый стандарт прошлых поколений.</td><td>Многие офисные и домашние компьютеры.</td></tr><tr><td>DDR5</td><td>Выше пропускная способность, новые режимы питания.</td><td>Современные платформы.</td></tr></tbody></table></div>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Диагностика накопителя</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Диагностика накопителя">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Что делать по шагам, если жёсткий диск или SSD ведёт себя странно.</p>
+    <ol><li>Сохранить важные данные и сделать резервную копию.</li><li>Проверить, видит ли накопитель BIOS или UEFI и система.</li><li>Посмотреть состояние SMART программой производителя.</li><li>Проверить свободное место и файловую систему средствами ОС.</li><li>Если слышны щелчки, диск пропадает или есть ошибки чтения, прекратить интенсивную работу и обратиться к специалисту.</li></ol>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Диагностика клавиатуры, мыши, принтера и монитора</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Диагностика клавиатуры, мыши, принтера и монитора">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Общий набор проверок, которые подходят для большинства устройств ввода и вывода.</p>
+    <ul><li>Проверить кабель, батарейки или заряд, USB-порт и подключение.</li><li>Переподключить устройство и попробовать другой порт.</li><li>Посмотреть настройки ОС и наличие драйвера в диспетчере устройств.</li><li>Для принтера проверить бумагу, картридж, очередь печати и выбранный принтер.</li><li>Для монитора проверить питание, видеокабель, выбранный вход и разрешение.</li></ul>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Профилактическое обслуживание компьютера</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Профилактическое обслуживание компьютера">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Что делать регулярно, чтобы компьютер работал дольше и без сбоев.</p>
+    <ul><li>Убирать пыль снаружи и чистить вентиляционные отверстия.</li><li>Следить за температурой и шумом вентиляторов.</li><li>Обновлять ОС, драйверы и программы из официальных источников.</li><li>Проверять антивирус и резервное копирование.</li><li>Проверять кабели, разъёмы и состояние накопителя.</li></ul>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Типовые неисправности периферии</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Типовые неисправности периферии">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Таблица с признаками поломки и тем, что проверить в первую очередь.</p>
+    <div class="table-wrap"><table class="data-table"><thead><tr><th>Устройство</th><th>Признак</th><th>Возможная причина и решение</th></tr></thead><tbody><tr><td>Монитор</td><td>Нет изображения</td><td>Проверить питание, кабель, выбранный вход и видеовыход.</td></tr><tr><td>Микрофон</td><td>Нет звука</td><td>Проверить выбранное устройство, разрешения и уровень входа.</td></tr><tr><td>Колонки</td><td>Нет звука или шум</td><td>Проверить питание, громкость, кабель и аудиовыход.</td></tr><tr><td>Веб-камера</td><td>Чёрный экран</td><td>Проверить разрешения приложений, подключение и драйвер.</td></tr><tr><td>Клавиатура</td><td>Не работают клавиши</td><td>Проверить раскладку, подключение, загрязнение и драйвер.</td></tr><tr><td>Мышь</td><td>Курсор двигается рывками</td><td>Почистить сенсор, проверить поверхность, батарейку и порт.</td></tr></tbody></table></div>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Комплексный алгоритм диагностики</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Комплексный алгоритм диагностики">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Единый порядок действий, который подходит почти для любой неисправности.</p>
+    <div class="schema"><img src="images/diagnostics-flow.svg" alt="Алгоритм диагностики: симптом, питание и кабели, настройки и драйверы, тест, специалист, повторная проверка" loading="lazy"></div><p class="hint">Нажмите на картинку, чтобы увеличить её.</p><p>Сначала нужно определить симптом, потом проверить питание и соединения, затем настройки и драйверы и выполнить тест. Если проблема осталась, устройство передают специалисту, а после ремонта проверяют снова.</p>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Подбор комплектации компьютера для разных пользователей</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Подбор комплектации компьютера для разных пользователей">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Для каждого человека нужна своя конфигурация, потому что задачи у всех разные.</p>
+    <div class="table-wrap"><table class="data-table"><thead><tr><th>Пользователь</th><th>Основная конфигурация</th><th>Почему подходит</th></tr></thead><tbody><tr><td>Студент</td><td>Современный процессор начального или среднего уровня, 16 ГБ ОЗУ, SSD на 512 ГБ, встроенная графика, монитор, клавиатура и мышь.</td><td>Хватает для браузера, документов, учёбы и видеосвязи.</td></tr><tr><td>Бухгалтер</td><td>Процессор среднего уровня, 16–32 ГБ ОЗУ, SSD на 1 ТБ, по возможности два монитора, ИБП.</td><td>Удобно работать с таблицами, учётными системами и множеством документов.</td></tr><tr><td>Веб-разработчик</td><td>Многоядерный процессор, 32 ГБ ОЗУ, SSD от 1 ТБ, дискретная графика при необходимости, монитор с высоким разрешением.</td><td>Подходит для редакторов кода, локальных серверов, виртуальных машин и графики.</td></tr></tbody></table></div><p class="note">Точные модели и бюджет нужно выбирать по актуальным ценам магазина и по совместимости сокета, материнской платы, памяти, корпуса и блока питания.</p>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Диагностика компьютера: устройства, драйверы и приложения</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Диагностика компьютера: устройства, драйверы и приложения">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Какие свойства смотреть у каждого устройства и что делать при типичных поломках.</p>
+    <p>В Windows для проверки используют окно «Выполнить» (Win + R): команда <code>msinfo32</code> показывает сведения о системе, <code>dxdiag</code> показывает графику и звук, а <code>devmgmt.msc</code> открывает устройства и драйверы. Установленные приложения смотрят в разделе «Приложения» или «Программы и компоненты».</p><div class="table-wrap"><table class="data-table"><thead><tr><th>Устройство, драйвер или приложение</th><th>Свойства</th><th>Что они значат и чем полезны</th><th>Возможные поломки и как исправить</th></tr></thead><tbody><tr><td>Процессор</td><td>Модель, число ядер, частота</td><td>Показывают возможности компьютера.</td><td>Перегрев или падение частоты: проверить охлаждение и нагрузку.</td></tr><tr><td>Оперативная память</td><td>Объём, тип, скорость</td><td>Влияет на то, сколько программ работает одновременно.</td><td>Ошибки памяти: проверить модули и запустить тест памяти.</td></tr><tr><td>Накопитель</td><td>Тип SSD или HDD, объём, состояние</td><td>Хранит систему и файлы. По состоянию видно риск отказа.</td><td>Ошибки чтения: сделать копию и провести диагностику.</td></tr><tr><td>Видеосистема</td><td>Модель, видеопамять, драйвер</td><td>Отвечает за вывод и обработку графики.</td><td>Артефакты на экране: проверить температуру, кабель и драйвер.</td></tr><tr><td>Сетевой адаптер</td><td>Модель, драйвер, скорость соединения</td><td>Обеспечивает подключение к сети.</td><td>Нет сети: проверить кабель, Wi-Fi и драйвер.</td></tr><tr><td>Аудиоустройство</td><td>Модель, драйвер, входы и выходы</td><td>Записывает и воспроизводит звук.</td><td>Нет звука: проверить устройство по умолчанию и громкость.</td></tr><tr><td>Клавиатура и мышь</td><td>Тип подключения, состояние</td><td>Нужны для ввода команд.</td><td>Проверить порт, батарейки, кабель и настройки.</td></tr><tr><td>Принтер</td><td>Модель, драйвер, очередь печати</td><td>Позволяет печатать документы.</td><td>Очистить очередь, проверить бумагу и подключение.</td></tr><tr><td>ОС и приложения</td><td>Версия, разрядность, обновления</td><td>Определяют совместимость и поддержку программ.</td><td>Обновить или восстановить приложение из официального источника.</td></tr></tbody></table></div>
+  </div>
+</article>
+
+<article class="entry-card" data-work>
+  <h3><span>Проверка клавиатуры и мыши</span><button type="button" class="toggle-btn" aria-expanded="true" aria-label="Свернуть или развернуть: Проверка клавиатуры и мыши">−</button></h3>
+  <div class="card-body">
+    <p class="explain">Как проверить устройства ввода и что записывать по итогам теста.</p>
+    <div class="table-wrap"><table class="data-table"><thead><tr><th>Проверка</th><th>Как выполнить</th><th>Что записать</th></tr></thead><tbody><tr><td>Клавиатура</td><td>Открыть онлайн-тест клавиатуры, нажать каждую клавишу по очереди, затем проверить сочетания из трёх–четырёх клавиш.</td><td>Какие клавиши сработали и были ли пропуски.</td></tr><tr><td>Мышь</td><td>Проверить левую и правую кнопки и колесо, сделать серию кликов.</td><td>Были ли двойные или пропущенные клики.</td></tr></tbody></table></div>
+  </div>
+</article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-logo">Тамерлан<span>●</span></div>
+  <p>Бахытхан Тамерлан · группа 2-135 W-D</p>
+  <p>© 2026 · Учебный проект: сайт создан в образовательных целях</p>
+  <p><a href="admin.html">Вход для владельца</a></p>
+</footer>
+
+<dialog id="lightbox" class="lightbox" aria-label="Увеличенное изображение">
+  <img src="" alt="">
+  <p></p>
+  <button type="button" class="btn" data-close>Закрыть</button>
+</dialog>
+<script src="js/main.js" defer></script>
+</body>
+</html>
