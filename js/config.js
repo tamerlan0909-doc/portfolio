@@ -2,6 +2,6 @@
    Вставьте адрес проекта и ключ anon public. Этот ключ предназначен для браузера:
    доступ к данным ограничивают правила RLS из supabase/setup.sql. */
 window.SITE_CONFIG = {
-  SUPABASE_URL: '',
-  SUPABASE_ANON_KEY: ''
+  SUPABASE_URL: 'https://kmvjattxfqytwnlcsezq.supabase.co',
+  SUPABASE_ANON_KEY: 'sb_publishable_PTrLCT9dmMLfIWETAgAYQw_wzgKuqET'
 };

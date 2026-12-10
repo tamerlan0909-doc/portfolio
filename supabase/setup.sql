@@ -19,7 +19,7 @@ create table if not exists public.reviews (
 -- 2. Владелец сайта (только эта почта может смотреть контакты, менять и удалять записи)
 create or replace function public.is_owner() returns boolean
 language sql stable as $$
-  select coalesce(auth.jwt() ->> 'email', '') = 'ВСТАВЬТЕ_СВОЮ_ПОЧТУ@example.com';
+  select coalesce(auth.jwt() ->> 'email', '') = 'toleutayev.azh@gmail.com';
 $$;
 
 -- 3. Права доступа (Row Level Security)
