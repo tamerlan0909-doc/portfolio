@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Прототипы в Figma — Бахытхан Тамерлан</title>
+  <meta name="description" content="Интерактивные прототипы интерфейсов">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="index.html" class="logo">Тамерлан<span class="logo-star">●</span></a>
+    <nav class="site-nav" id="siteNav" aria-label="Основное меню">
+      <a href="index.html">Главная</a>
+      <a href="safety.html" title="Техника безопасности и охрана труда">Безопасность</a>
+      <a href="hardware.html" title="Компьютерное оборудование и периферия">Оборудование</a>
+      <a href="software.html" title="Операционные системы и программное обеспечение">ОС и ПО</a>
+      <a href="security.html" title="Информационная безопасность">Инфобезопасность</a>
+      <a href="figma.html" class="active" aria-current="page" title="Прототипы в Figma">Figma</a>
+      <a href="ux-ui.html">UX/UI</a>
+      <a href="html-css.html" title="HTML, CSS и JavaScript">HTML · CSS · JS</a>
+      <a href="reviews.html">Отзывы</a>
+    </nav>
+    <div class="topbar-tools">
+      <button type="button" class="theme-toggle" id="themeToggle" aria-pressed="false">☾ Тёмная тема</button>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav">☰ Меню</button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="page-hero-inner">
+    <div class="hero-badge">Бахытхан Тамерлан · Web Design · группа 2-135 W-D</div>
+    <h1>Прототипы в Figma</h1>
+  </div>
+</section>
+
+<main class="page-content" id="content">
+<h2 class="section-title">Прототипы в Figma</h2>
+<p class="intro">Здесь собраны прототипы, которые я сделал в Figma. У каждого есть название, описание и ссылка на интерактивный прототип.</p>
+<section class="project" aria-labelledby="fp1">
+  <h3 id="fp1">Доставка еды</h3>
+  <!-- TODO: заменить описание на своё -->
+  <p>Прототип интерфейса сервиса доставки еды: можно посмотреть, как пользователь выбирает блюда и оформляет заказ.</p>
+  <p><a class="btn" href="https://www.figma.com/design/WrkUma9QZUbObN2xv9S9Eq/Untitled?node-id=1-3" target="_blank" rel="noopener">Открыть интерактивный прототип в Figma</a></p>
+</section>
+
+<section class="project" aria-labelledby="fp2">
+  <h3 id="fp2">Туры</h3>
+  <!-- TODO: заменить описание на своё -->
+  <p>Прототип интерфейса туристической компании: можно посмотреть, как пользователь выбирает тур и знакомится с предложениями.</p>
+  <p><a class="btn" href="https://www.figma.com/design/WrkUma9QZUbObN2xv9S9Eq/Untitled?node-id=11-2&amp;p=f" target="_blank" rel="noopener">Открыть интерактивный прототип в Figma</a></p>
+</section>
+
+<section class="project" aria-labelledby="fp3">
+  <h3 id="fp3">Музыка</h3>
+  <!-- TODO: заменить описание на своё -->
+  <p>Прототип интерфейса музыкального сервиса: можно посмотреть, как пользователь выбирает и слушает музыку.</p>
+  <p><a class="btn" href="https://www.figma.com/design/WrkUma9QZUbObN2xv9S9Eq/Untitled" target="_blank" rel="noopener">Открыть интерактивный прототип в Figma</a></p>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-logo">Тамерлан<span>●</span></div>
+  <p>Бахытхан Тамерлан · группа 2-135 W-D</p>
+  <p>© 2026 · Учебный проект: сайт создан в образовательных целях</p>
+  <p><a href="admin.html">Вход для владельца</a></p>
+</footer>
+<div class="toast-area" id="toastArea" aria-live="polite"></div>
+<script src="js/main.js" defer></script>
+</body>
+</html>
